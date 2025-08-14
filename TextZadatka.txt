@@ -1,0 +1,44 @@
+Opšte napomene za sve klase:
+- Atributi ne mogu biti javni.
+- Kreirati sve potrebne javne metode koje ?e obezbediti da program radi (uklju?uju?i konstruktore i
+destruktor).
+- Izbe?i na svaki na?in dupliranje koda u celom projektu.
+- Pridržavati se osnovnih principa objektno orijentisanog programiranja.
+- Zabranjena upotreba ugra?enog tipa string.
+
+
+Zadatak:
+Turisti?ka agencija organizuje odlazak na zimovanje. Agencija prihvata dva tipa putnika – za sankanje i za
+skijanje.
+Glavni program treba da omogu?i slede?e:
+
+A) Odlazak na Kopaonik autobusom i
+- Pravljenje dva autobusa na osnovu zadatog broja putnika. Putnik se opisuje svojim imenom i
+šifrom sedišta (niz karaktera).
+- Putnik koji je pošao na sankanje se opisuje zapreminom i gustinom svojih saonica (smatrati da
+saonice predstavljaju kvadar), dok se skijaš opisuje dužinom skija, masom skija i masom
+pancerica u gramima.
+- Popunjavanje tre?eg autobusa premeštanjem putnika iz prethodna dva. Ukoliko postoje putnici sa
+istim šiframa sedišta, ne premeštati putnike iz drugog autobusa.
+- Ulazak putnika u autobus, samo ako u autobusu ve? ne postoji putnik sa istim sedištem.
+- Prikaz liste putnika autobusa.
+- ?uvanje liste putnika u vidu tekstualnog fajla.
+- Omogu?iti opciju da se izbaci putnik sa najtežom opremom iz autobusa.
+- Potrebno je odrediti ukupnu masu opreme putnika.
+
+
+B) Odlazak na Staru planinu kombijem i
+- Pravljenje dva kombija na osnovu maksimalnog broja putnika.
+- Prvi kombi prevozi skijaše koji se opisuju masom skija, masom pancerica i posedovanjem
+kacige. Skijaš mora imati validne vrednosti za sve atribute, a pancerice i skije ne smeju imati
+ve?u masu od 3000 grama.
+- Drugi kombi prevozi putnike za sankanje koji su predstavljeni tipom int koji opisuje masu
+saonica u gramima.
+- Ulazak putnika u kombi. Ukoliko su sva mesta popunjena prijaviti grešku.
+- Prikaz liste putnika kombija.
+- U?itavanje liste putnika iz tekstualnog fajla.
+- Potrebno je odrediti ukupnu masu opreme putnika.
+- Prikazati putnika sa najlakšom opremom.
+- Izbaciti putnika na osnovnu indeksa u nizu. Ukoliko takav putnik ne postoji prijaviti grešku.
+- Proširiti glavni program tako da obezbedi obradu izuzetaka.
+PREDMETNI NASTAVNICI I ASISTENTI
